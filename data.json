@@ -1,20 +1,14 @@
 {
-  "temperature": 23.4,
-  "humidity": 44.0,
+  "temperature": 21.5,
+  "humidity": 38.0,
   "set_temperature": 28,
-  "updated_at": "2026-12-09T15:45:14.105103+09:00",
+  "updated_at": "2026-12-10T07:07:23.828162+09:00",
   "history": [
     {
-      "date": "2026-12-09",
-      "time": "07:05",
-      "temp": 22.3,
-      "hum": 42.0
-    },
-    {
-      "date": "2026-12-09",
-      "time": "15:45",
-      "temp": 23.4,
-      "hum": 44.0
+      "date": "2026-12-10",
+      "time": "07:07",
+      "temp": 21.5,
+      "hum": 38.0
     }
   ]
 }
